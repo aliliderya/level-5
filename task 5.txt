@@ -1,0 +1,27 @@
+#include <iostream>
+using namespace std;
+
+
+int reqemSayi(int n) {
+    int say = 0;
+    
+    if (n == 0) 
+        return 1;  
+
+    while (n > 0) {
+        n /= 10;    
+        say++;
+    }
+    return say;
+}
+
+int main() {
+    int eded;
+
+    cout << "Bir ədəd daxil edin: ";
+    cin >> eded;
+
+    cout << "Rəqəmlərin sayı: " << reqemSayi(eded) << endl;
+
+    return 0;
+}

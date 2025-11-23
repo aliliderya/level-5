@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+// Funksiya yuxarıda
+void boyuk(int a, int b) {
+    if (a > b)
+        cout << "Böyük ədəd: " << a << endl;
+    else if (b > a)
+        cout << "Böyük ədəd: " << b << endl;
+    else
+        cout << "Ədədlər bərabərdir: " << a << endl;
+}
+
+int main() {
+    int x, y;
+
+    cout << "İki ədəd daxil edin: ";
+    cin >> x >> y;
+
+    // Funksiyanı çağırırıq
+    boyuk(x, y);
+
+    return 0;
+}

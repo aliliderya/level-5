@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+void eded(int number) {
+    if (number % 2 == 0) {
+        cout << " cütdür." << endl;
+    } else {
+        cout << " təkdir." << endl;
+    }
+}
+
+int main() {
+    int n;
+    cout << "Eded daxil edin: ";
+    cin >> n;
+
+    eded(n); 
+
+    return 0;
+}

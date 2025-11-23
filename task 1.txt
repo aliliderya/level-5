@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+// Funksiyaları yuxarıda yazırıq
+int kvadrat(int n) {
+    return n * n;
+}
+
+int kub(int n) {
+    return n * n * n;
+}
+
+int main() {
+    int a;
+
+    cout << "Bir ədəd daxil edin: ";
+    cin >> a;
+
+    cout << "Ədədin kvadratı: " << kvadrat(a) << endl;
+    cout << "Ədədin kubu: " << kub(a) << endl;
+
+    return 0;
+}

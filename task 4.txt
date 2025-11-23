@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+void cem(int n) {
+    int toplam = 0;
+    for (int i = 1; i <= 100; i++) {
+        toplam += i;
+    }
+    cout << "1-dən 100-ə qədər ədədlərin cəmi: " << toplam << endl;
+}
+
+int main() {
+    cem(100); 
+    return 0;
+}

@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+int cem(int n) {
+    int sum = 0;
+
+    for (int i = 1; i <= n; i++) {
+        sum += i;
+    }
+
+    return sum; 
+}
+
+int main() {
+    int n;
+    cout << "Eded daxil edin: ";
+    cin >> n;
+
+    int cavab = cem(n);
+
+    cout <<  cavab << endl;
+
+    return 0;
+}
